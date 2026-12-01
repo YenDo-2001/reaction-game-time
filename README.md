@@ -105,3 +105,11 @@ The hal/ interfaces and third_party/span compatibility header retain their
 original headers. TI-generated configuration/startup files and the FreeRTOS
 configuration are included; SDK implementation files are supplied by the
 separately installed TI SDK. Preserve existing copyright/license notices.
+
+## Additional sources
+
+Included below is a link to the schematic of our hardware diagram, showcased in the slides.
+https://drive.google.com/file/d/15Py25mZqI0M2XHNNucB-vX2dKsEft4jt/view?usp=sharing
+
+It is a Google Drive link but it should have a prompt to open with draw.io to see it as its whole true design.
+We did it this way since draw.io requires authentication to some google account to share an embedded link directly, so might as well have a GDrive link to click from in case grader needs to check the schematic in closer view.
